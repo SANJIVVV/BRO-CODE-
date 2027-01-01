@@ -66,6 +66,7 @@ LeetCode Journey
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0278-first-bad-version) |
 ## Newton's Method
 |  |
 | ------- |
@@ -83,4 +84,8 @@ LeetCode Journey
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
