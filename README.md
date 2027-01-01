@@ -7,6 +7,7 @@ LeetCode Journey
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0013-roman-to-integer) |
+| [0146-lru-cache](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0146-lru-cache) |
 | [0205-isomorphic-strings](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0205-isomorphic-strings) |
 | [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -88,4 +89,16 @@ LeetCode Journey
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0278-first-bad-version) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0146-lru-cache) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
