@@ -8,6 +8,7 @@ LeetCode Journey
 | ------- |
 | [0013-roman-to-integer](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0205-isomorphic-strings) |
+| [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -17,6 +18,7 @@ LeetCode Journey
 |  |
 | ------- |
 | [0228-summary-ranges](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0228-summary-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -72,8 +74,13 @@ LeetCode Journey
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0258-add-digits) |
+| [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0258-add-digits) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
