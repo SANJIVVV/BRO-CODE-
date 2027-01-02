@@ -21,6 +21,7 @@ LeetCode Journey
 |  |
 | ------- |
 | [0228-summary-ranges](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0228-summary-ranges) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/SANJIVVV/BRO-CODE-/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
@@ -86,6 +87,7 @@ LeetCode Journey
 ## Sorting
 |  |
 | ------- |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/SANJIVVV/BRO-CODE-/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
 ## Interactive
 |  |
