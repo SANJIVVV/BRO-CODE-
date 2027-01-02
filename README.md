@@ -9,12 +9,14 @@ LeetCode Journey
 | [0013-roman-to-integer](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0013-roman-to-integer) |
 | [0146-lru-cache](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0146-lru-cache) |
 | [0205-isomorphic-strings](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0205-isomorphic-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SANJIVVV/BRO-CODE-/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0205-isomorphic-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SANJIVVV/BRO-CODE-/tree/master/1796-second-largest-digit-in-a-string) |
 ## Array
 |  |
 | ------- |
