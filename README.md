@@ -6,6 +6,7 @@ LeetCode Journey
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0013-roman-to-integer) |
 | [0146-lru-cache](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0146-lru-cache) |
 | [0205-isomorphic-strings](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0205-isomorphic-strings) |
@@ -20,6 +21,7 @@ LeetCode Journey
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0001-two-sum) |
 | [0228-summary-ranges](https://github.com/SANJIVVV/BRO-CODE-/tree/master/0228-summary-ranges) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/SANJIVVV/BRO-CODE-/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [3842-toggle-light-bulbs](https://github.com/SANJIVVV/BRO-CODE-/tree/master/3842-toggle-light-bulbs) |
